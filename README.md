@@ -26,7 +26,7 @@ Hair-Studio Papounidis is fully custom website, built for a barbershop in my loc
 ### Wordpress Development - Design 
 
 Veracity is a website rebuild project with a custom design implementation and maintenance needs. Website was built using Wordpress & Elementor so I had to get along with theese tools. I redesigned the whole website from scratch in Figma after making sure client was pleased with the new design. Then I implemented the design in Elementor, took care of the plugins and updated PHP version.
-### https://veracity.gr/arxiki-redesign/
+### https://veracity.gr/
 
 ### Backend Development
 All hackathons is an open source projcet where I am contributing along with [mgiannopoulos24](https://github.com/mgiannopoulos24). I am developing the Backend of the Project including all backend cli functionalities, APIs, API tests, CRUD Operations, Admin Panel Implementation, Database Handling. You can check out here:
